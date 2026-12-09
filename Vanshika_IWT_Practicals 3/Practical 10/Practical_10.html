@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #ffffff; color: #111111; line-height: 1.5; }
+        .skip-link { position: absolute; left: -999px; top: 0; background: #000; color: #fff; padding: 8px; }
+        .skip-link:focus { left: 10px; top: 10px; z-index: 100; }
+        header { background: #0f172a; color: #ffffff; padding: 16px 24px; }
+        nav ul { list-style: none; padding: 0; margin: 8px 0 0 0; display: flex; gap: 18px; }
+        nav a { color: #ffffff; text-decoration: underline; font-weight: bold; }
+        a:focus, button:focus, input:focus { outline: 3px solid #f59e0b; outline-offset: 2px; }
+        main { max-width: 780px; margin: 20px auto; padding: 16px; border: 1px solid #cbd5e1; border-radius: 6px; }
+        label { display: block; font-weight: bold; margin-top: 10px; }
+        input { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #334155; border-radius: 4px; box-sizing: border-box; }
+        button { margin-top: 12px; background: #1d4ed8; color: #ffffff; border: none; padding: 10px 16px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <!-- Keyboard Skip Navigation Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+ 
+    <header>
+        <h1>Accessible Chitkara Student Portal</h1>
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="#main-content">Home</a></li>
+                <li><a href="#profile">Student Profile</a></li>
+                <li><a href="#feedback">Feedback Form</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main id="main-content" tabindex="-1">
+        <section id="profile">
+            <h2>Campus Library Access</h2>
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='90'><rect width='420' height='90' fill='%23e2e8f0'/><text x='210' y='52' font-family='Arial' font-size='16' font-weight='bold' fill='%230f172a' text-anchor='middle'>Chitkara Central Library – Open 8 AM to 8 PM</text></svg>"
+                 alt="Chitkara Central Library banner showing opening hours 8 AM to 8 PM" width="420" height="90">
+        </section>
+ 
+        <section id="feedback">
+            <h2>Accessible Request Form</h2>
+            <form aria-describedby="form-help">
+                <p id="form-help">All fields marked with an asterisk (*) are required.</p>
+                <label for="acc-name">Student Name *</label>
+                <input type="text" id="acc-name" name="name" required aria-required="true">
+ 
+                <label for="acc-email">University Email *</label>
+                <input type="email" id="acc-email" name="email" required aria-required="true">
+ 
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

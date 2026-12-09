@@ -1,0 +1,13 @@
+Practical_14 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 14
+
+AIM
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+RELEVANT DETAILS
+Experiment focus: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Main program file: Practical_14.html
+Output screenshot: Practical_14_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

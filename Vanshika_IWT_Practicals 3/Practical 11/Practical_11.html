@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline, Internal, and External CSS</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="Practical_11.css">
+    <!-- Internal CSS -->
+    <style>
+        .internal-box {
+            background-color: #eff6ff;
+            border-left: 5px solid #2563eb;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            font-family: Georgia, serif;
+        }
+        .internal-box h2 {
+            color: rgb(30, 64, 175);
+            letter-spacing: 0.5px;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Inline CSS -->
+        <h1 style="color: #b91c1c; text-align: center; text-transform: uppercase; font-size: 24px;">
+            CSS Styling Methods Demonstration
+        </h1>
+ 
+        <div class="internal-box">
+            <h2>1. Internal CSS Section</h2>
+            <p>This block is styled using <strong>internal CSS</strong> inside the <code>&lt;style&gt;</code> tag, demonstrating RGB colors, <code>rem</code> units, and Georgia typography.</p>
+        </div>
+ 
+        <div class="external-box">
+            <h2>2. External CSS Section</h2>
+            <p class="styled-text">This block is styled using an <strong>external stylesheet (style.css)</strong>, demonstrating HEX colors, line-height, text-decoration, and percentage width.</p>
+        </div>
+ 
+        <!-- Inline CSS Paragraph -->
+        <p style="background-color: #fef3c7; padding: 10px; border: 1px dashed #d97706; font-size: 14px;">
+            <strong>3. Inline CSS:</strong> This paragraph uses the <code>style</code> attribute directly on the HTML element.
+        </p>
+    </div>
+</body>
+</html>

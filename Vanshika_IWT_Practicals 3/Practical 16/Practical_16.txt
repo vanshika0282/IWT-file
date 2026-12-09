@@ -1,0 +1,13 @@
+Practical_16 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 16
+
+AIM
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+RELEVANT DETAILS
+Experiment focus: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+Main program file: Practical_16.html
+Output screenshot: Practical_16_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

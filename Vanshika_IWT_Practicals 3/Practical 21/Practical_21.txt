@@ -1,0 +1,13 @@
+Practical_21 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 21
+
+AIM
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+RELEVANT DETAILS
+Experiment focus: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+Main program file: Practical_21.html
+Output screenshot: Practical_21_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

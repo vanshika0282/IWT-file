@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chitkara CSE TechHub - Complete Responsive Mini Project using HTML5, CSS3, and Bootstrap 5.">
+    <title>Mini Project – Chitkara CSE TechHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #b91c1c 100%);
+            color: #ffffff;
+            padding: 36px 20px;
+            border-radius: 8px;
+        }
+        .feature-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">CSE TechHub</a>
+            <div class="navbar-nav ms-auto flex-row gap-3">
+                <a class="nav-link active" href="#tracks">Tracks</a>
+                <a class="nav-link" href="#register">Register</a>
+            </div>
+        </div>
+    </nav>
+ 
+    <main class="container my-4">
+        <section class="hero-section text-center mb-4">
+            <h1 class="h2 fw-bold">Chitkara CSE TechHub – Mini Project</h1>
+            <p class="mb-3">Integrating HTML5 Semantic Tags, CSS3 Animations, Bootstrap 5 Grid, Optimization &amp; Deployment</p>
+            <a href="#register" class="btn btn-light fw-bold btn-sm">Join Workshop</a>
+        </section>
+ 
+        <section id="tracks" class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-3">
+                    <h2 class="h5 text-danger">HTML5 &amp; Accessibility</h2>
+                    <p class="small text-muted mb-0">Semantic structure, SEO meta tags, and ARIA-compliant forms.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-3">
+                    <h2 class="h5 text-primary">CSS3 &amp; Flexbox</h2>
+                    <p class="small text-muted mb-0">Responsive media queries, pseudo-elements, and smooth transitions.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card feature-card h-100 p-3">
+                    <h2 class="h5 text-success">Bootstrap &amp; GitHub Pages</h2>
+                    <p class="small text-muted mb-0">12-column responsive grid deployed live with zero validation errors.</p>
+                </div>
+            </div>
+        </section>
+ 
+        <section id="register" class="card p-3 shadow-sm">
+            <h2 class="h5 mb-3">Quick Workshop Registration</h2>
+            <form class="row g-2">
+                <div class="col-md-5">
+                    <input type="text" class="form-control form-control-sm" placeholder="Student Name" required>
+                </div>
+                <div class="col-md-5">
+                    <input type="email" class="form-control form-control-sm" placeholder="Chitkara Email" required>
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-danger btn-sm w-100">Submit</button>
+                </div>
+            </form>
+        </section>
+    </main>
+ 
+    <footer class="text-center py-3 text-muted small">
+        &copy; 2026 Chitkara University – B.E. CSE (1st Semester) IWT Mini Project
+    </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Practical_24 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 24
+
+AIM
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+RELEVANT DETAILS
+Experiment focus: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+Main program file: Practical_24.html
+Output screenshot: Practical_24_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

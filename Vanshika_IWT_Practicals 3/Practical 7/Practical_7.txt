@@ -1,0 +1,13 @@
+Practical_7 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 7
+
+AIM
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+RELEVANT DETAILS
+Experiment focus: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+Main program file: Practical_7.html
+Output screenshot: Practical_7_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

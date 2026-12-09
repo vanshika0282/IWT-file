@@ -1,0 +1,13 @@
+Practical_13 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 13
+
+AIM
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+RELEVANT DETAILS
+Experiment focus: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+Main program file: Practical_13.html
+Output screenshot: Practical_13_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

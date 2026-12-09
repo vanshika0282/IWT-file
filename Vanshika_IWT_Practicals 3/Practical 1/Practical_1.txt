@@ -1,0 +1,13 @@
+Practical_1 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 1
+
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+RELEVANT DETAILS
+Experiment focus: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Main program file: Practical_1.html
+Output screenshot: Practical_1_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

@@ -1,0 +1,13 @@
+Practical_15 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 15
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+RELEVANT DETAILS
+Experiment focus: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+Main program file: Practical_15.html
+Output screenshot: Practical_15_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

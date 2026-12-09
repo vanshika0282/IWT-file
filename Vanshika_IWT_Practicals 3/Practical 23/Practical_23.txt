@@ -1,0 +1,13 @@
+Practical_23 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 23
+
+AIM
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+RELEVANT DETAILS
+Experiment focus: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+Main program file: Practical_23.html
+Output screenshot: Practical_23_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

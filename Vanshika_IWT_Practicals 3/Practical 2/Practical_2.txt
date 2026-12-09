@@ -1,0 +1,14 @@
+Practical_2 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 2
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+RELEVANT DETAILS
+Experiment focus: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Main program file: Practical_2.html
+Additional asset: vanshika-photo.webp (profile image).
+Output screenshot: Practical_2_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

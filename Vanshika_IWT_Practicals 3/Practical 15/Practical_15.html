@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal - Media Queries</title>
+    <style>
+        html { font-size: 16px; }
+        body { font-family: Georgia, serif; margin: 0; background: #f8fafc; color: #0f172a; }
+        header {
+            background: #0f172a;
+            color: #fff;
+            padding: 3vh 4vw;
+            text-align: center;
+        }
+        header h1 { font-size: 2rem; margin: 0; }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.2rem;
+            padding: 1.5rem 4vw;
+        }
+        .news-card {
+            background: #fff;
+            border: 1px solid #cbd5e1;
+            padding: 1rem;
+            border-radius: 6px;
+        }
+        .tag { font-family: Arial, sans-serif; font-size: 0.75rem; color: #b91c1c; font-weight: bold; text-transform: uppercase; }
+        /* Tablet Breakpoint */
+        @media (max-width: 900px) {
+            .news-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        /* Mobile Breakpoint */
+        @media (max-width: 600px) {
+            html { font-size: 14px; }
+            .news-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara Campus Chronicle</h1>
+        <p style="margin:4px 0 0 0; font-size:0.95rem;">Responsive News Portal (Desktop, Tablet &amp; Mobile)</p>
+    </header>
+    <main class="news-grid">
+        <article class="news-card">
+            <span class="tag">Technology</span>
+            <h2>AI &amp; Web Hackathon 2026</h2>
+            <p>Over 200 first-year CSE students participated in building responsive web applications.</p>
+        </article>
+        <article class="news-card">
+            <span class="tag">Academics</span>
+            <h2>IWT Lab Evaluations</h2>
+            <p>Practical assessments for 26CSE0106 will cover HTML5, CSS3, and Bootstrap layouts.</p>
+        </article>
+        <article class="news-card">
+            <span class="tag">Sports</span>
+            <h2>Inter-Hostel Cricket Cup</h2>
+            <p>Final match scheduled this Saturday at the University Sports Complex.</p>
+        </article>
+    </main>
+</body>
+</html>

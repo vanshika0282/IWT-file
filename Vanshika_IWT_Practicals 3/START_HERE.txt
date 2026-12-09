@@ -1,0 +1,18 @@
+VANSHIKA — IWT PRACTICALS
+Roll Number: 2610990282
+
+This folder contains all 24 IWT practical experiments. Each practical has its own
+folder named "Practical N" and includes:
+- Practical_N.html: the main HTML program
+- Practical_N.txt: aim and relevant details
+- Practical_N_output.png: the corresponding output screenshot
+
+Additional files are included where required:
+- Practical 2: vanshika-photo.webp
+- Practical 11: Practical_11.css
+
+The complete practical record PDF, including the screenshots embedded in the
+original practical document, is in this root folder:
+Vanshika_IWT_Practical_File.pdf
+
+Open each HTML file in a browser. Keep its supporting assets in the same folder.

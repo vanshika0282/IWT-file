@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - UI/UX Design</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f1f5f9; color: #1e293b; }
+        header { background: #1e293b; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: #e2e8f0; text-decoration: none; margin-left: 18px; font-size: 14px; font-weight: 600; }
+        nav a:hover { color: #ffffff; text-decoration: underline; }
+        .container { max-width: 820px; margin: 20px auto; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 0 16px; }
+        .card { background: #fff; padding: 18px; border-radius: 8px; border: 1px solid #cbd5e1; }
+        h2 { margin-top: 0; font-size: 18px; color: #0f172a; }
+        .btn { display: inline-block; background: #b91c1c; color: #fff; padding: 9px 16px; border: none; border-radius: 4px; cursor: pointer; font-weight: 600; text-decoration: none; font-size: 14px; }
+        .btn:hover { background: #991b1b; }
+        input, textarea { width: 100%; padding: 8px; margin: 6px 0 12px 0; border: 1px solid #94a3b8; border-radius: 4px; box-sizing: border-box; }
+        .feedback-success { margin-top: 12px; padding: 10px; border-radius: 4px; background: #dcfce7; color: #166534; border: 1px solid #86efac; font-size: 13px; }
+        .feedback-info { margin-top: 10px; padding: 10px; border-radius: 4px; background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <header>
+        <strong>Chitkara Student Portal</strong>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#courses">Courses</a>
+            <a href="#support">Helpdesk</a>
+        </nav>
+    </header>
+ 
+    <main class="container">
+        <section class="card" id="dashboard">
+            <h2>Quick Actions</h2>
+            <p>Access your attendance, timetable, and IWT lab assignments from one consistent interface.</p>
+            <a class="btn" href="#courses">View Timetable</a>
+            <div class="feedback-success">System Ready: All portal services are online.</div>
+        </section>
+ 
+        <section class="card" id="support">
+            <h2>Submit Query</h2>
+            <form action="#support" method="post">
+                <label for="topic">Subject:</label>
+                <input type="text" id="topic" name="topic" placeholder="e.g., Lab Schedule" required>
+                <label for="msg">Message:</label>
+                <textarea id="msg" name="msg" rows="2" placeholder="Describe your issue..." required></textarea>
+                <button class="btn" type="submit">Send Query</button>
+            </form>
+            <div class="feedback-info">Confirmation message will appear after form submission.</div>
+        </section>
+    </main>
+</body>
+</html>

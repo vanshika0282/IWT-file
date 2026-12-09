@@ -1,0 +1,13 @@
+Practical_3 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 3
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+RELEVANT DETAILS
+Experiment focus: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+Main program file: Practical_3.html
+Output screenshot: Practical_3_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

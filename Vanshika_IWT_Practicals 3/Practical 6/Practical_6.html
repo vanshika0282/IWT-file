@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f1f5f9; }
+        .form-card { max-width: 600px; margin: auto; background: #fff; padding: 22px; border: 1px solid #cbd5e1; border-radius: 8px; }
+        h2 { margin-top: 0; color: #0f172a; border-bottom: 2px solid #b91c1c; padding-bottom: 8px; }
+        .field { margin-bottom: 12px; }
+        label { display: block; font-weight: bold; margin-bottom: 4px; font-size: 14px; }
+        input[type="text"], input[type="password"], select, textarea {
+            width: 100%; padding: 8px; border: 1px solid #94a3b8; border-radius: 4px; box-sizing: border-box;
+        }
+        .inline-options label { display: inline-block; font-weight: normal; margin-right: 14px; }
+        .btn-group { margin-top: 14px; }
+        button { padding: 9px 18px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .btn-submit { background: #b91c1c; color: #fff; }
+        .btn-reset { background: #64748b; color: #fff; margin-left: 8px; }
+    </style>
+</head>
+<body>
+    <div class="form-card">
+        <h2>Chitkara University – Student Registration Portal</h2>
+        <form action="#" method="post">
+            <!-- Text Field -->
+            <div class="field">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+            </div>
+ 
+            <!-- Password Field -->
+            <div class="field">
+                <label for="password">Create Portal Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password">
+            </div>
+ 
+            <!-- Radio Buttons -->
+            <div class="field inline-options">
+                <label>Gender:</label>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+ 
+            <!-- Dropdown List -->
+            <div class="field">
+                <label for="branch">Course &amp; Branch:</label>
+                <select id="branch" name="branch">
+                    <option value="">-- Select Branch --</option>
+                    <option value="cse">B.E. CSE (Core)</option>
+                    <option value="aiml">B.E. CSE (AI &amp; ML)</option>
+                    <option value="ece">B.E. ECE</option>
+                </select>
+            </div>
+ 
+            <!-- Checkboxes -->
+            <div class="field inline-options">
+                <label>Technical Clubs Interested In:</label>
+                <label><input type="checkbox" name="clubs" value="coding"> Coding Club</label>
+                <label><input type="checkbox" name="clubs" value="web"> Web Dev Club</label>
+                <label><input type="checkbox" name="clubs" value="robotics"> Robotics</label>
+            </div>
+ 
+            <!-- Textarea -->
+            <div class="field">
+                <label for="address">Residential Address:</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter permanent address"></textarea>
+            </div>
+ 
+            <!-- Submit and Reset Buttons -->
+            <div class="btn-group">
+                <button type="submit" class="btn-submit">Register Student</button>
+                <button type="reset" class="btn-reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

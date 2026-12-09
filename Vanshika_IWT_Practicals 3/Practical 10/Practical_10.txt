@@ -1,0 +1,13 @@
+Practical_10 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 10
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+RELEVANT DETAILS
+Experiment focus: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+Main program file: Practical_10.html
+Output screenshot: Practical_10_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

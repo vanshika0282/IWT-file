@@ -1,0 +1,14 @@
+Practical_11 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 11
+
+AIM
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+RELEVANT DETAILS
+Experiment focus: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Main program file: Practical_11.html
+Additional file: Practical_11.css (external stylesheet).
+Output screenshot: Practical_11_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

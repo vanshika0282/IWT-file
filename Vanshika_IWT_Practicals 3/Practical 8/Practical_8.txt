@@ -1,0 +1,13 @@
+Practical_8 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 8
+
+AIM
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+RELEVANT DETAILS
+Experiment focus: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+Main program file: Practical_8.html
+Output screenshot: Practical_8_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

@@ -1,0 +1,13 @@
+Practical_17 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 17
+
+AIM
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+RELEVANT DETAILS
+Experiment focus: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+Main program file: Practical_17.html
+Output screenshot: Practical_17_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

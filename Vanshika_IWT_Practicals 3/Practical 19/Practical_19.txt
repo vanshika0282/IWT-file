@@ -1,0 +1,13 @@
+Practical_19 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 19
+
+AIM
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+RELEVANT DETAILS
+Experiment focus: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Main program file: Practical_19.html
+Output screenshot: Practical_19_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

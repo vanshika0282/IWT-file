@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu - CSS Flexbox</title>
+    <style>
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #fffbeb; color: #1e293b; }
+        header { background: #b91c1c; color: #fff; text-align: center; padding: 16px; }
+        .menu-flex {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: stretch;
+            gap: 16px;
+            padding: 20px;
+            max-width: 820px;
+            margin: auto;
+        }
+        .dish-card {
+            flex: 1 1 220px;
+            background: #ffffff;
+            border: 1px solid #fcd34d;
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .dish-card h3 { margin: 0 0 6px 0; color: #991b1b; }
+        .price { font-weight: bold; color: #15803d; margin-top: 10px; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="margin:0; font-size:22px;">Chitkara Campus Cafeteria – Menu</h1>
+    </header>
+    <div class="menu-flex">
+        <div class="dish-card">
+            <div>
+                <h3>Paneer Tikka Sandwich</h3>
+                <p>Grilled multigrain bread with spiced cottage cheese and mint chutney.</p>
+            </div>
+            <div class="price">&#8377;85</div>
+        </div>
+        <div class="dish-card">
+            <div>
+                <h3>Masala Dosa</h3>
+                <p>Crispy South Indian crepe served with sambar and coconut chutney.</p>
+            </div>
+            <div class="price">&#8377;90</div>
+        </div>
+        <div class="dish-card">
+            <div>
+                <h3>Cold Coffee</h3>
+                <p>Chilled espresso blended with milk and vanilla ice cream.</p>
+            </div>
+            <div class="price">&#8377;70</div>
+        </div>
+    </div>
+</body>
+</html>

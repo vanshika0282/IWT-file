@@ -1,0 +1,13 @@
+Practical_4 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 4
+
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+RELEVANT DETAILS
+Experiment focus: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Main program file: Practical_4.html
+Output screenshot: Practical_4_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

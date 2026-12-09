@@ -1,0 +1,13 @@
+Practical_5 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 5
+
+AIM
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+RELEVANT DETAILS
+Experiment focus: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+Main program file: Practical_5.html
+Output screenshot: Practical_5_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

@@ -1,0 +1,13 @@
+Practical_18 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 18
+
+AIM
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+RELEVANT DETAILS
+Experiment focus: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+Main program file: Practical_18.html
+Output screenshot: Practical_18_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.

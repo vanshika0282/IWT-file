@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Classes and Pseudo-Elements</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background-color: #f4f4f4; color: #222222; }
+        .box { max-width: 650px; margin: auto; background-color: #ffffff; padding: 20px; border: 1px solid #cccccc; }
+        /* Pseudo-elements ::before and ::after */
+        h1::before { content: "[CSS] "; color: maroon; }
+        h1::after { content: " Demo"; color: navy; }
+        .quote::before { content: '"'; font-size: 20px; color: maroon; font-weight: bold; }
+        .quote::after { content: '"'; font-size: 20px; color: maroon; font-weight: bold; }
+        .notice::after {
+            content: " (NEW)";
+            color: green;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        /* Pseudo-classes :hover, :first-child, :nth-child */
+        ul li { padding: 8px; border-bottom: 1px solid #dddddd; }
+        ul li:first-child { font-weight: bold; color: maroon; }
+        ul li:nth-child(even) { background-color: #f9f9f9; }
+        ul li:hover { background-color: #e6f0ff; }
+        .btn {
+            background-color: navy; color: white; border: none;
+            padding: 9px 16px; cursor: pointer; margin-top: 10px;
+        }
+        .btn:hover { background-color: maroon; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Pseudo-Classes &amp; Pseudo-Elements</h1>
+        <p class="quote">CSS pseudo-elements insert content without changing the HTML structure.</p>
+        <h3 class="notice">Department Notice Board</h3>
+        <ul>
+            <li>HTML5 &amp; CSS3 Lab File Submission</li>
+            <li>Mid-Semester Practical Schedule</li>
+            <li>Web Design Workshop on Saturday</li>
+            <li>GitHub Pages Hosting Session</li>
+        </ul>
+        <button class="btn" type="button">Hover Over Button</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 1 - HTTP Observation</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background-color: #ffffff; color: #222222; }
+        h2 { color: navy; border-bottom: 2px solid navy; padding-bottom: 6px; }
+        .diagram { border: 1px solid #888888; background-color: #f9f9f9; padding: 14px; margin: 14px 0; text-align: center; }
+        .box { display: inline-block; width: 28%; border: 1px solid #333333; background-color: #ffffff; padding: 10px; vertical-align: middle; }
+        .arrow { display: inline-block; width: 34%; font-size: 13px; vertical-align: middle; }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+        th, td { border: 1px solid #444444; padding: 8px; text-align: left; }
+        th { background-color: #eeeeee; }
+    </style>
+</head>
+<body>
+    <h2>Client–Server Architecture &amp; HTTP Observation</h2>
+    <p>This webpage is used to observe HTTP Request and Response headers in Google Chrome Developer Tools (Network Tab).</p>
+ 
+    <div class="diagram">
+        <div class="box">
+            <strong>Web Browser (Client)</strong><br>
+            Sends HTTP GET Request
+        </div>
+        <div class="arrow">
+            --- HTTP Request (GET /index.html) ---&gt;<br><br>
+            &lt;--- HTTP Response (200 OK) ---
+        </div>
+        <div class="box">
+            <strong>Web Server</strong><br>
+            Returns HTML, CSS &amp; Images
+        </div>
+    </div>
+ 
+    <h3>Sample HTTP Network Observation</h3>
+    <table>
+        <tr>
+            <th>Resource</th>
+            <th>Request Method</th>
+            <th>Status Code</th>
+            <th>Content-Type</th>
+        </tr>
+        <tr>
+            <td>index.html</td>
+            <td>GET</td>
+            <td>200 OK</td>
+            <td>text/html</td>
+        </tr>
+        <tr>
+            <td>style.css</td>
+            <td>GET</td>
+            <td>200 OK</td>
+            <td>text/css</td>
+        </tr>
+    </table>
+</body>
+</html>

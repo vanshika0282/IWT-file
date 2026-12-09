@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors, Specificity &amp; Inheritance</title>
+    <style>
+        /* Inheritance: font-family and color inherited by children */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #1e293b;
+            background: #f1f5f9;
+            margin: 20px;
+        }
+        /* Element Selector (Specificity: 0,0,1) */
+        p {
+            color: #475569;
+            margin: 6px 0;
+        }
+        /* Class Selector (Specificity: 0,1,0) - overrides element selector */
+        .highlight {
+            color: #1d4ed8;
+            font-weight: 600;
+        }
+        /* ID Selector (Specificity: 1,0,0) - overrides class selector */
+        #student-banner {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 16px;
+            border-radius: 6px;
+        }
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: #b91c1c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        /* Combined / Descendant & Child Selectors */
+        .profile-card > h3 {
+            border-bottom: 2px solid #b91c1c;
+            padding-bottom: 4px;
+        }
+        .profile-card ul li {
+            margin-bottom: 4px;
+        }
+        .profile-card {
+            background: #ffffff;
+            padding: 18px;
+            margin-top: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div id="student-banner">
+        <h1 style="margin:0;">Student Profile: Ananya Verma</h1>
+        <p class="highlight" style="color: #93c5fd;">B.E. CSE (Core) – Semester 1 | Chitkara University</p>
+    </div>
+ 
+    <div class="profile-card">
+        <h3>Selector &amp; Specificity Demonstration</h3>
+        <p>This paragraph uses the <strong>element selector</strong> (gray color).</p>
+        <p class="highlight">This paragraph uses the <strong>.highlight class selector</strong> (blue color overrides element selector).</p>
+        <ul>
+            <li>Descendant selector styles list items inside <code>.profile-card</code>.</li>
+            <li>Attribute selector styles external link: <a href="https://www.chitkara.edu.in" target="_blank">Chitkara Portal</a></li>
+        </ul>
+    </div>
+</body>
+</html>

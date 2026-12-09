@@ -1,0 +1,13 @@
+Practical_12 — Introduction to Web Technologies
+Student: Vanshika
+Roll Number: 2610990282
+Practical Number: 12
+
+AIM
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+RELEVANT DETAILS
+Experiment focus: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+Main program file: Practical_12.html
+Output screenshot: Practical_12_output.png
+The program content and output screenshot are taken from the supplied IWT practical record.
